@@ -38,30 +38,6 @@ Design · Develop · Improve
 ![Flask](https://img.shields.io/badge/Flask-333333?style=for-the-badge&logo=flask&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
-## Featured Projects
-
-| Project | Technologies | Description |
-| :--- | :--- | :--- |
-| [3D Action Prototype](https://github.com/cryogenicmilk/MyUE1stGame) | UE5 / C++ | ベクトル演算・状態管理・キャラクター制御 |
-| [Toast Clicker](https://github.com/cryogenicmilk/2DClickerGame) | Unity / C# | 確率判定・データ設計・処理の一元化 |
-| [Portfolio Repositories](https://github.com/cryogenicmilk/PortfolioRepos) | Unity / C# | 制作物・実装コード |
-
-## Technical Interests
-
-- Software Architecture
-- Object-Oriented Programming
-- Backend Development
-- Refactoring & Maintainability
-- Game Programming
-
-## GitHub Activity
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=cryogenicmilk&show_icons=true&theme=github_dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=cryogenicmilk&layout=compact&theme=github_dark&hide_border=true)
-
 </div>
 
 ---
