@@ -3,10 +3,6 @@
 
 # Ryota Fujii
 
-**Software Development / Game Programming**
-
-Design · Develop · Improve
-
 </div>
 
 ## About Me
